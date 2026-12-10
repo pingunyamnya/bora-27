@@ -84,7 +84,7 @@
   function flatten(row) { return Object.assign({}, row.data, {id:row.id,_rev:row.revision,_created:row.created_at,_updated:row.updated_at,_deleted:row.deleted_at || null}); }
   function normalizeConfig(input) {
     const c = input || {};
-    return {url:String(c.url || c.supabaseUrl || c.SUPABASE_URL || '').trim().replace(/\/$/, ''),key:String(c.key || c.supabaseKey || c.SUPABASE_PUBLISHABLE_KEY || '').trim(),siteUrl:String(c.siteUrl || '').trim(),bucket:'days27_private',appName:c.appName || '애본의 보라 다이어리'};
+    return {url:String(c.url || c.supabaseUrl || c.SUPABASE_URL || '').trim().replace(/\/$/, ''),key:String(c.key || c.supabaseKey || c.SUPABASE_PUBLISHABLE_KEY || '').trim(),siteUrl:String(c.siteUrl || '').trim(),bucket:'days27_private',appName:c.appName || '은지의 보라 다이어리'};
   }
   function checkConfig(input) {
     const c = normalizeConfig(input);
@@ -405,7 +405,7 @@
       }
       const manifest = {format:'aebon-purple-diary',schemaVersion:1,createdAt:now(),records:rows.map(r => ({id:r.id,kind:r.kind,data:clone(r.data),revision:r.revision,createdAt:r.created_at,updatedAt:r.updated_at,deletedAt:r.deleted_at || null})),files};
       zip.file('manifest.json',JSON.stringify(manifest,null,2));
-      zip.file('읽어주세요.txt','애본의 보라 다이어리 전체 백업\n앱 설정의 백업 가져오기에서 이 ZIP 파일을 선택하세요.\n기록과 첨부파일이 포함되며 로그인 계정, 비밀번호, Supabase 프로젝트 설정은 포함되지 않습니다.\n개인 자료이므로 안전한 위치에 보관하세요.\n');
+      zip.file('읽어주세요.txt','은지의 보라 다이어리 전체 백업\n앱 설정의 백업 가져오기에서 이 ZIP 파일을 선택하세요.\n기록과 첨부파일이 포함되며 로그인 계정, 비밀번호, Supabase 프로젝트 설정은 포함되지 않습니다.\n개인 자료이므로 안전한 위치에 보관하세요.\n');
       return zip.generateAsync({type:'blob',compression:'DEFLATE',compressionOptions:{level:3}});
     }
     async _openBackup(file) {

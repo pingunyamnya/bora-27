@@ -5,5 +5,5 @@ window.DIARY_CONFIG = {
   // Empty uses the current HTTP(S) app address; register that address in Supabase Auth.
   siteUrl: '',
   bucket: 'days27_private',
-  appName: '애본의 보라 다이어리'
+  appName: '은지의 보라 다이어리'
 };
