@@ -1,4 +1,4 @@
--- 애본의 보라 다이어리 v1.0.1 · days27_ namespace
+-- 은지의 보라 다이어리 v1.0.1 · days27_ namespace
 -- Run in the SQL Editor of your OWN Supabase project.
 -- Re-runnable: manages this app's days27_* objects and days27_private bucket.
 -- Creates a new namespace; does not rename/copy/delete existing diary_* data.
